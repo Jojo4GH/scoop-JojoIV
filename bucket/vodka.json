@@ -9,7 +9,10 @@
             "hash": "e12bd35aa927ef22825e6ae130b85f83de66baf06bf6e869c755f0d3662de040"
         }
     },
-    "pre_install": "New-Item -Path \"$dir\\vodka-portable.txt\" -ItemType File -Force | Out-Null",
+    "pre_install": [
+        "New-Item -Path \"$dir\\vodka-portable.txt\" -ItemType File -Force | Out-Null",
+        "New-Item -Path \"$dir\\launcher-config.json\" -ItemType File -Force | Out-Null"
+    ],
     "bin": "vodka.exe",
     "shortcuts": [
         [
